@@ -1,4 +1,4 @@
-# Sei
+# [SUNSET] Sei
 
 ## Core
 

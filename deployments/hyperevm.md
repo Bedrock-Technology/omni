@@ -1,4 +1,4 @@
-# HyperEVM
+# [SUNSET] HyperEVM
 
 ## Core
 
