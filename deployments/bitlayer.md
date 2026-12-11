@@ -1,4 +1,4 @@
-# Bitlayer
+# [SUNSET] Bitlayer
 
 ## Core
 
